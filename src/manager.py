@@ -71,4 +71,18 @@ class Manager:
             )
         for tenant in tenants_in_apartment ] 
     
-    
+    def get_debtors(self, apartment_key: str, year: int, month: int)
+        if month < 1 or month > 12:
+            raise ValueError("Month must be between 1 and 12")
+        rozliczenie=self.get_settlement(apartment_key, year, month)
+        lista_rozliczen=self.create_tenants_settlements(rozliczenie)
+
+        debtors=[]
+        for x in lista_rozliczen:
+            if x.balance_pln < 0:
+                debtors.append(x.tenant)
+        return debtors
+
+    def get_annual_report(self, year: int)
+        koszty=
+        przychody=

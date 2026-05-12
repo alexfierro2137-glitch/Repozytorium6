@@ -71,3 +71,5 @@ if __name__ == '__main__':
     display_tenants(manager)
     
     print(f"\n{'=' * 70}\n")
+
+    
